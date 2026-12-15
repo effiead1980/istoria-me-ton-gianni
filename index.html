@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ιστορία με τον Γιάννη</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="brand"><div class="brandmark">Ι</div><div>ΙΣΤΟΡΙΑ <span style="font-weight:400">ΜΕ ΑΝΑΚΑΛΥΨΗ</span></div></div>
+ <div class="header-right"><div class="font-controls"><button class="ghost small" aria-label="Κανονικά γράμματα" onclick="document.body.classList.remove('font-large')">Α</button><button class="ghost small" aria-label="Μεγαλύτερα γράμματα" onclick="document.body.classList.add('font-large')">Α+</button></div><span id="userLabel">Προσωπικός χώρος μελέτης</span><button class="ghost small" onclick="showLogin()">Αλλαγή μαθητή</button></div>
+</header>
+<div id="loginScreen" class="modalback">
+ <div class="modal" style="max-width:460px;text-align:center">
+  <div class="brandmark" style="margin:0 auto 15px">Ι</div>
+  <div class="eyebrow">Ε΄ Δημοτικού</div><h1 style="color:var(--navy);margin:5px 0">Καλώς ήρθες!</h1>
+  <p class="muted">Εδώ μαθαίνεις Ιστορία ακούγοντας, ανακαλύπτοντας και συνδέοντας τα γεγονότα.</p>
+  <label for="nickname">Το nickname σου</label><input id="nickname" placeholder="π.χ. Ιστορικός_10" maxlength="24">
+  <button style="width:100%;margin-top:15px" onclick="login()">Ξεκινάμε</button>
+  <p class="muted" style="font-size:12px;margin-top:15px">Δεν χρειάζεται email ή προσωπικά στοιχεία.</p>
+ </div>
+</div>
+<div class="layout">
+<aside class="no-print">
+ <div class="nav-label">Ο χώρος μου</div>
+ <button class="navbtn active" data-page="home" onclick="navigate('home')"><span class="navicon">⌂</span>Αρχική</button>
+ <button class="navbtn" data-page="chapters" onclick="navigate('chapters')"><span class="navicon">▤</span>Τα κεφάλαιά μου</button>
+ <button class="navbtn" data-page="maps" onclick="navigate('maps')"><span class="navicon">⌘</span>Σχεδιαγράμματα</button>
+ <button class="navbtn" data-page="discover" onclick="navigate('discover')"><span class="navicon">⌕</span>Ανακαλύπτω</button>
+ <button class="navbtn" data-page="workbook" onclick="navigate('workbook')"><span class="navicon">▧</span>Το τετράδιό μου</button>
+ <button class="navbtn" data-page="progress" onclick="navigate('progress')"><span class="navicon">◴</span>Η πρόοδός μου</button>
+ <div class="nav-label" style="margin-top:20px">Οικογένεια</div>
+ <button class="navbtn" data-page="parent" onclick="parentAccess()"><span class="navicon">⚙</span>Περιοχή γονέα</button>
+</aside>
+<main id="main"></main>
+</div>
+<footer>Ιστορία με τον Γιάννη · Προσωπικό περιβάλλον μάθησης</footer>
+<div id="modalRoot"></div>
+<script src="app.js"></script>
+</body></html>
