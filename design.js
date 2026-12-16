@@ -39,6 +39,19 @@
       const title=(card.querySelector('h3')||{}).textContent||'';
       const art=artFor(number.trim(),title);
       if(art)card.dataset.art=art;else delete card.dataset.art;
+      // swap the scene for the matching uploaded picture, as a real <img>
+      let img=card.querySelector('img.chapter-art');
+      if(art){
+        const src='illustrations/'+art+'.png';
+        if(!img){
+          img=document.createElement('img');
+          img.className='chapter-art';
+          img.alt='';
+          img.decoding='async';
+          card.prepend(img);
+        }
+        if(img.getAttribute('src')!==src)img.src=src;
+      }else if(img){img.remove();}
     });
     document.querySelectorAll('.chapter-card, .card').forEach(card=>{
       const pill=card.querySelector('.pill');

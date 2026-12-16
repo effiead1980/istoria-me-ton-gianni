@@ -204,13 +204,15 @@ main{padding:clamp(22px,3.2vw,44px) clamp(16px,3.2vw,50px);max-width:1300px;widt
   border-bottom:2px solid var(--line);
   transition:transform .4s var(--pop)
 }
-.chapter-card[data-art="ch01"]::before{background-image:url("illustrations/ch01.svg")}
-.chapter-card[data-art="ch02"]::before{background-image:url("illustrations/ch02.svg")}
-.chapter-card[data-art="ch13"]::before{background-image:url("illustrations/ch13.svg")}
-.chapter-card[data-art="ch14"]::before{background-image:url("illustrations/ch14.svg")}
-.chapter-card[data-art="ch15"]::before{background-image:url("illustrations/ch15.svg")}
-.chapter-card[data-art="ch16"]::before{background-image:url("illustrations/ch16.svg")}
+/* uploaded artwork: a real <img> layer above the fallback scene */
+.chapter-card>.chapter-art{
+  position:absolute;left:0;right:0;top:0;width:100%;height:104px;display:block;
+  object-fit:cover;object-position:center 32%;
+  border-bottom:2px solid var(--line);
+  transition:transform .4s var(--pop);z-index:0;pointer-events:none
+}
 .chapter-card:hover::before{transform:scale(1.06)}
+.chapter-card:hover>.chapter-art{transform:scale(1.06)}
 .chapter-card:hover .chapter-number{transform:rotate(-8deg) scale(1.08)}
 .chapter-number{
   position:absolute;left:20px;top:78px;width:52px;height:52px;border-radius:18px;
@@ -445,12 +447,13 @@ footer{padding:26px;color:#A08C7A;text-align:center;font-size:13px}
   .card{padding:18px}
   .chapter-card{padding:118px 18px 18px;min-height:280px}
   .chapter-card::before{height:96px}
+  .chapter-card>.chapter-art{height:96px}
   .chapter-number{top:72px;left:16px;width:48px;height:48px;font-size:18px}
   .chapter-card[data-done="true"]::after{width:52px;height:52px;top:10px;right:10px}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
-  .card:hover,.choice:hover:not(:disabled),.navbtn:hover,.mission .tile:hover,.chapter-card:hover::before{transform:none}
+  .card:hover,.choice:hover:not(:disabled),.navbtn:hover,.mission .tile:hover,.chapter-card:hover::before,.chapter-card:hover>.chapter-art{transform:none}
   .hero-art{animation:none}
 }
 }
