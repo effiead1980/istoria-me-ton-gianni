@@ -9,7 +9,7 @@
 </head>
 <body>
 <header>
- <div class="brand"><div class="brandmark">Ι</div><div>ΙΣΤΟΡΙΑ <span style="font-weight:400">ΜΕ ΑΝΑΚΑΛΥΨΗ</span></div></div>
+ <div class="brand"><div class="brandmark">Ι</div><div>ΙΣΤΟΡΙΑ <span style="font-weight:400">ΜΕ ΤΟΝ ΓΙΑΝΝΗ</span></div></div>
  <div class="header-right"><div class="font-controls"><button class="ghost small" aria-label="Κανονικά γράμματα" onclick="document.body.classList.remove('font-large')">Α</button><button class="ghost small" aria-label="Μεγαλύτερα γράμματα" onclick="document.body.classList.add('font-large')">Α+</button></div><span id="userLabel">Προσωπικός χώρος μελέτης</span><button class="ghost small" onclick="showLogin()">Αλλαγή μαθητή</button></div>
 </header>
 <div id="loginScreen" class="modalback">
@@ -31,6 +31,7 @@
  <button class="navbtn" data-page="discover" onclick="navigate('discover')"><span class="navicon">⌕</span>Ανακαλύπτω</button>
  <button class="navbtn" data-page="workbook" onclick="navigate('workbook')"><span class="navicon">▧</span>Το τετράδιό μου</button>
  <button class="navbtn" data-page="progress" onclick="navigate('progress')"><span class="navicon">◴</span>Η πρόοδός μου</button>
+ <button class="navbtn" data-page="review" onclick="navigate('review')">Επανάληψη 13–16</button>
  <div class="nav-label" style="margin-top:20px">Οικογένεια</div>
  <button class="navbtn" data-page="parent" onclick="parentAccess()"><span class="navicon">⚙</span>Περιοχή γονέα</button>
 </aside>
@@ -38,5 +39,5 @@
 </div>
 <footer>Ιστορία με τον Γιάννη · Προσωπικό περιβάλλον μάθησης</footer>
 <div id="modalRoot"></div>
-<script src="app.js"></script>
+<script src="app.js?v=5"></script>
 </body></html>
