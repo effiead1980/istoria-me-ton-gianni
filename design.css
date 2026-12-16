@@ -200,13 +200,16 @@ main{padding:clamp(22px,3.2vw,44px) clamp(16px,3.2vw,50px);max-width:1300px;widt
 }
 .chapter-card::before{
   content:"";position:absolute;left:0;right:0;top:0;height:104px;
-  background:var(--art-scene-dome) center/cover no-repeat;
+  background:url("illustrations/ch-default.svg") center/cover no-repeat;
   border-bottom:2px solid var(--line);
   transition:transform .4s var(--pop)
 }
-.chapter-card:nth-child(3n+2)::before{background-image:var(--art-scene-walls)}
-.chapter-card:nth-child(3n+3)::before{background-image:var(--art-scene-scroll)}
-.chapter-card:nth-child(3n+4)::before{background-image:var(--art-scene-mosaic)}
+.chapter-card[data-art="ch01"]::before{background-image:url("illustrations/ch01.svg")}
+.chapter-card[data-art="ch02"]::before{background-image:url("illustrations/ch02.svg")}
+.chapter-card[data-art="ch13"]::before{background-image:url("illustrations/ch13.svg")}
+.chapter-card[data-art="ch14"]::before{background-image:url("illustrations/ch14.svg")}
+.chapter-card[data-art="ch15"]::before{background-image:url("illustrations/ch15.svg")}
+.chapter-card[data-art="ch16"]::before{background-image:url("illustrations/ch16.svg")}
 .chapter-card:hover::before{transform:scale(1.06)}
 .chapter-card:hover .chapter-number{transform:rotate(-8deg) scale(1.08)}
 .chapter-number{

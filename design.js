@@ -18,7 +18,28 @@
     setTimeout(()=>box.remove(),1900);
   }
 
+  // one illustrated scene per chapter, matched to its historical content
+  const ART_BY_NUMBER={'1':'ch01','2':'ch02','13':'ch13','14':'ch14','15':'ch15','16':'ch16'};
+  const ART_BY_TITLE=[
+    [/Αγία Σοφία/,'ch15'],
+    [/στάση του [νΝ]ίκα|Δήμοι/,'ch14'],
+    [/Ιουστινιανός/,'ch13'],
+    [/Ρωμαίοι κυβερνούν/,'ch01'],
+    [/πολιτισμό/,'ch02'],
+    [/σύνορα|βυζαντινό κράτος/,'ch16']
+  ];
+  function artFor(number,title){
+    const byTitle=ART_BY_TITLE.find(([re])=>re.test(title));
+    return ART_BY_NUMBER[number]||(byTitle?byTitle[1]:'');
+  }
+
   function tag(){
+    document.querySelectorAll('.chapter-card').forEach(card=>{
+      const number=(card.querySelector('.chapter-number')||{}).textContent||'';
+      const title=(card.querySelector('h3')||{}).textContent||'';
+      const art=artFor(number.trim(),title);
+      if(art)card.dataset.art=art;else delete card.dataset.art;
+    });
     document.querySelectorAll('.chapter-card, .card').forEach(card=>{
       const pill=card.querySelector('.pill');
       if(!pill)return;

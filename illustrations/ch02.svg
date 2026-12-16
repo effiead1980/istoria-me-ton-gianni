@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 132" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ρωμαίος συγκλητικός θαυμάζει ελληνικό άγαλμα, αμφορείς και παπύρους">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF6E6"/><stop offset=".6" stop-color="#F3E3CA"/><stop offset="1" stop-color="#E3CFB0"/>
+    </linearGradient>
+    <linearGradient id="niche" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9B7D9"/><stop offset="1" stop-color="#9C87B5"/>
+    </linearGradient>
+    <linearGradient id="marble" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#EFF0F4"/><stop offset="1" stop-color="#C6C7D2"/>
+    </linearGradient>
+    <linearGradient id="pedestal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFCF4"/><stop offset="1" stop-color="#D9C3A0"/>
+    </linearGradient>
+    <linearGradient id="toga" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF8"/><stop offset="1" stop-color="#E4D6BE"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A6BC9"/><stop offset="1" stop-color="#5B4BC4"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E7D8BE"/><stop offset="1" stop-color="#C6A882"/>
+    </linearGradient>
+    <linearGradient id="scroll" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF9EC"/><stop offset="1" stop-color="#E9D6B2"/>
+    </linearGradient>
+    <linearGradient id="gold2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/><stop offset="1" stop-color="#D98F1E"/>
+    </linearGradient>
+    <radialGradient id="spot" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFF6DC" stop-opacity=".95"/><stop offset="1" stop-color="#FFF6DC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A2C4A" stop-opacity="0"/><stop offset="1" stop-color="#3A2C4A" stop-opacity=".26"/>
+    </linearGradient>
+    <radialGradient id="vig" cx=".5" cy=".45" r=".72">
+      <stop offset=".5" stop-color="#2A1B3C" stop-opacity="0"/><stop offset="1" stop-color="#2A1B3C" stop-opacity=".3"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="480" height="132" fill="url(#wall)"/>
+
+  <!-- niche with statue -->
+  <path d="M150 104V54c0-18 14-32 32-32s32 14 32 32v50z" fill="url(#niche)"/>
+  <path d="M156 104V56c0-15 12-27 26-27s26 12 26 27v48z" fill="#B6A2CC" opacity=".55"/>
+  <circle cx="182" cy="52" r="40" fill="url(#spot)"/>
+
+  <!-- marble statue of Athena -->
+  <g>
+    <path d="M170 100V78c0-6 5-10 12-10s12 4 12 10v22z" fill="url(#marble)"/>
+    <path d="M170 92h24" stroke="#BFC1CD" stroke-width="1.6"/>
+    <path d="M170 84c6-4 18-4 24 0" stroke="#C9CAD5" stroke-width="1.6" fill="none"/>
+    <circle cx="182" cy="64" r="7.5" fill="url(#marble)"/>
+    <path d="M174 62c1-6 15-6 16 0 1-7-2-11-8-11s-9 4-8 11z" fill="#E3E5EC"/>
+    <path d="M175 56c2-6 12-6 14 0" fill="#CFD1DC"/>
+    <path d="M182 50c1.6 2.4 2.2 5 2.2 7h-4.4c0-2 .6-4.6 2.2-7z" fill="#E3E5EC"/>
+    <path d="M196 78V44" stroke="#D3D5DE" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M196 42l4 8h-8z" fill="#E3E5EC"/>
+    <path d="M170 80c-5 2-7 8-6 14l6-2z" fill="url(#marble)"/>
+    <path d="M160 100h44v6h-44z" fill="url(#pedestal)"/>
+    <path d="M164 106h36v4h-36z" fill="#D9C3A0"/>
+    <path d="M160 100h44v2h-44z" fill="#FFFDF6"/>
+  </g>
+
+  <!-- Roman senator -->
+  <g stroke="#2A2340" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M300 104V72c0-8 5-12 12-12h14c7 0 12 4 12 12v32z" fill="url(#toga)"/>
+    <path d="M300 104V72c0-8 5-12 12-12l-4 44z" fill="#EFE2CA"/>
+    <path d="M300 96c8 4 18 5 26 1l-2 7h-24z" fill="url(#purple)" opacity=".9"/>
+    <path d="M318 60c5 0 8 3 8 7s-3 7-8 7-8-3-8-7 3-7 8-7z" fill="#EAB98E"/>
+    <path d="M311 62c1-5 13-5 14 0 2-6-1-9-7-9s-9 3-7 9z" fill="#5B463A"/>
+    <path d="M312 68c1 3 3 5 6 5s5-2 6-5" stroke="#C48F68" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+    <path d="M330 74c5 2 8 6 9 11" stroke="#EAB98E" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M300 74c-5 2-8 6-9 11" stroke="#EAB98E" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- scroll the senator reads -->
+  <g transform="rotate(-8 344 84)">
+    <rect x="330" y="78" width="34" height="13" rx="2" fill="url(#scroll)"/>
+    <path d="M330 78c-3 0-5 1.5-5 3.5s2 3.5 5 3.5" fill="url(#scroll)"/>
+    <path d="M364 78c3 0 5 1.5 5 3.5s-2 3.5-5 3.5" fill="url(#scroll)"/>
+    <path d="M336 83h22M336 87h16" stroke="#C4A97F" stroke-width="1.4"/>
+  </g>
+
+  <!-- Greek props: amphora, lyre, scrolls -->
+  <g>
+    <path d="M62 104c-8 0-13-7-13-16 0-8 5-13 13-13s13 5 13 13c0 9-5 16-13 16z" fill="url(#scroll)"/>
+    <path d="M55 74h14v-5H55z" fill="#D8BE97"/>
+    <path d="M62 82c4 0 7 2 7 6s-3 6-7 6-7-2-7-6 3-6 7-6z" fill="#E4566B" opacity=".55"/>
+    <path d="M62 104c-4 0-7-4-7-9" stroke="#C4A97F" stroke-width="1.4" fill="none"/>
+  </g>
+  <g>
+    <path d="M96 104V92c-9-3-14-10-14-18h28c0 8-5 15-14 18v12z" fill="url(#gold2)" />
+    <path d="M82 74h28" stroke="#B4610E" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M88 78c0 8 4 12 8 12s8-4 8-12" stroke="#B4610E" stroke-width="1.6" fill="none"/>
+  </g>
+  <g>
+    <rect x="118" y="96" width="34" height="8" rx="3" fill="url(#scroll)"/>
+    <rect x="122" y="89" width="28" height="8" rx="3" fill="#FFF3DA"/>
+    <rect x="126" y="83" width="22" height="7" rx="3" fill="#F0E0BE"/>
+  </g>
+
+  <!-- mosaic floor + meander band -->
+  <rect y="104" width="480" height="28" fill="url(#floor)"/>
+  <rect y="104" width="480" height="3" fill="#F6E7CB"/>
+  <g fill="#B98C5F" opacity=".45">
+    <rect x="0" y="116" width="60" height="2"/><rect x="60" y="116" width="60" height="2"/>
+    <rect x="120" y="116" width="60" height="2"/><rect x="180" y="116" width="60" height="2"/>
+    <rect x="240" y="116" width="60" height="2"/><rect x="300" y="116" width="60" height="2"/>
+    <rect x="360" y="116" width="60" height="2"/><rect x="420" y="116" width="60" height="2"/>
+  </g>
+  <g stroke="#8A6BAE" stroke-width="2" fill="none" opacity=".45">
+    <path d="M0 8h18v10H8v-6h10"/>
+    <path d="M28 8h18v10H36v-6h10"/>
+    <path d="M56 8h18v10H64v-6h10"/>
+    <path d="M84 8h18v10H92v-6h10"/>
+    <path d="M400 8h18v10h-10v-6h10"/>
+    <path d="M428 8h18v10h-10v-6h10"/>
+    <path d="M456 8h18v10h-10v-6h10"/>
+  </g>
+  <rect width="480" height="132" fill="url(#shade)"/>
+  <path d="M150 0h120l-90 132H96z" fill="#FFF6DC" opacity=".16"/>
+  <g fill="#3A2A20" opacity=".08">
+    <circle cx="24" cy="18" r="1"/><circle cx="72" cy="46" r="1"/><circle cx="120" cy="22" r="1"/>
+    <circle cx="168" cy="58" r="1"/><circle cx="216" cy="30" r="1"/><circle cx="264" cy="66" r="1"/>
+    <circle cx="312" cy="26" r="1"/><circle cx="360" cy="52" r="1"/><circle cx="408" cy="20" r="1"/>
+    <circle cx="456" cy="48" r="1"/><circle cx="48" cy="90" r="1"/><circle cx="144" cy="104" r="1"/>
+    <circle cx="240" cy="88" r="1"/><circle cx="336" cy="100" r="1"/><circle cx="432" cy="86" r="1"/>
+  </g>
+  <rect width="480" height="132" fill="url(#vig)"/>
+</svg>

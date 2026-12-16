@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 132" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ο αυτοκράτορας Ιουστινιανός κρατά κώδικα νόμων σε βυζαντινή αίθουσα με ψηφιδωτά">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4B3A6B"/><stop offset=".55" stop-color="#6B5390"/><stop offset="1" stop-color="#8C6FA8"/>
+    </linearGradient>
+    <linearGradient id="goldwall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD87A"/><stop offset=".5" stop-color="#E8A93A"/><stop offset="1" stop-color="#B47A1C"/>
+    </linearGradient>
+    <linearGradient id="curtain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A4FBF"/><stop offset="1" stop-color="#4B2A78"/>
+    </linearGradient>
+    <linearGradient id="marble" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFCF6"/><stop offset="1" stop-color="#CDB9A6"/>
+    </linearGradient>
+    <linearGradient id="cloak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8C5FD0"/><stop offset="1" stop-color="#4A2A86"/>
+    </linearGradient>
+    <linearGradient id="tunic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF3DC"/><stop offset="1" stop-color="#DCC49C"/>
+    </linearGradient>
+    <linearGradient id="crown" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE79A"/><stop offset="1" stop-color="#D08C1C"/>
+    </linearGradient>
+    <linearGradient id="codex" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF6E4"/><stop offset="1" stop-color="#E8D3AE"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9D6BE"/><stop offset="1" stop-color="#B79A79"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFE9A8" stop-opacity=".85"/><stop offset="1" stop-color="#FFE9A8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241539" stop-opacity="0"/><stop offset="1" stop-color="#241539" stop-opacity=".3"/>
+    </linearGradient>
+    <radialGradient id="vig" cx=".5" cy=".45" r=".72">
+      <stop offset=".5" stop-color="#1E1230" stop-opacity="0"/><stop offset="1" stop-color="#1E1230" stop-opacity=".38"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="480" height="132" fill="url(#bg)"/>
+
+  <!-- gold mosaic apse -->
+  <path d="M170 104V58c0-24 20-44 44-44s44 20 44 44v46z" fill="url(#goldwall)"/>
+  <g fill="#FFF0C0" opacity=".45">
+    <circle cx="186" cy="34" r="1.6"/><circle cx="202" cy="26" r="1.6"/><circle cx="222" cy="22" r="1.6"/><circle cx="244" cy="26" r="1.6"/><circle cx="256" cy="36" r="1.6"/>
+    <circle cx="180" cy="50" r="1.6"/><circle cx="196" cy="42" r="1.6"/><circle cx="214" cy="38" r="1.6"/><circle cx="234" cy="38" r="1.6"/><circle cx="252" cy="44" r="1.6"/><circle cx="264" cy="56" r="1.6"/>
+    <circle cx="176" cy="68" r="1.6"/><circle cx="192" cy="60" r="1.6"/><circle cx="212" cy="56" r="1.6"/><circle cx="236" cy="56" r="1.6"/><circle cx="256" cy="62" r="1.6"/><circle cx="268" cy="74" r="1.6"/>
+  </g>
+  <circle cx="214" cy="66" r="62" fill="url(#halo)"/>
+
+  <!-- curtains -->
+  <path d="M140 14c14 22 18 52 14 90h-24c-6-34-2-66 10-90z" fill="url(#curtain)"/>
+  <path d="M288 14c-14 22-18 52-14 90h24c6-34 2-66-10-90z" fill="url(#curtain)"/>
+  <path d="M140 14c6 10 10 22 12 34-8 4-16 4-24 0 4-12 8-24 12-34z" fill="#A66BD8" opacity=".6"/>
+  <path d="M288 14c-6 10-10 22-12 34 8 4 16 4 24 0-4-12-8-24-12-34z" fill="#A66BD8" opacity=".6"/>
+
+  <!-- marble columns -->
+  <g>
+    <rect x="112" y="30" width="16" height="74" fill="url(#marble)"/>
+    <rect x="108" y="24" width="24" height="8" rx="2" fill="#F2E4D2"/>
+    <rect x="112" y="98" width="16" height="6" fill="#E3D2BE"/>
+    <rect x="288" y="30" width="16" height="74" fill="url(#marble)"/>
+    <rect x="284" y="24" width="24" height="8" rx="2" fill="#F2E4D2"/>
+    <rect x="288" y="98" width="16" height="6" fill="#E3D2BE"/>
+    <path d="M116 34v60M124 34v60M292 34v60M300 34v60" stroke="#D9C6B2" stroke-width="1.2" opacity=".8"/>
+  </g>
+
+  <!-- Justinian -->
+  <g stroke="#2A2340" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M198 104V80c0-8 6-13 16-13s16 5 16 13v24z" fill="url(#tunic)"/>
+    <path d="M214 46c9 0 14 7 14 15s-6 14-14 14-14-6-14-14 5-15 14-15z" fill="#EFC49A"/>
+    <path d="M203 52c2-8 20-8 22 0 3-9-3-14-11-14s-14 5-11 14z" fill="#4A3524"/>
+    <path d="M206 64c2 4 5 6 8 6s6-2 8-6" stroke="#C48F68" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+    <path d="M209 68c1.6 4 3.4 6 5 6s3.4-2 5-6c-3 1.6-7 1.6-10 0z" fill="#5B463A"/>
+    <circle cx="209.4" cy="54" r="1.3" fill="#3B2C28"/>
+    <circle cx="218.6" cy="54" r="1.3" fill="#3B2C28"/>
+    <!-- crown -->
+    <path d="M200 42h28v-6h-28z" fill="url(#crown)"/>
+    <path d="M204 36c0-5 4-9 10-9s10 4 10 9z" fill="url(#crown)"/>
+    <circle cx="214" cy="27" r="2.6" fill="#FFF3C4"/>
+    <path d="M203 42v7M225 42v7" stroke="#F2C24E" stroke-width="1.8"/>
+    <circle cx="203" cy="50" r="1.8" fill="#FFF3C4"/><circle cx="225" cy="50" r="1.8" fill="#FFF3C4"/>
+    <!-- cloak -->
+    <path d="M198 60c-6 4-9 14-8 44h12V60z" fill="url(#cloak)"/>
+    <path d="M230 60c6 4 9 14 8 44h-12V60z" fill="url(#cloak)"/>
+    <path d="M200 60c-4 2-6 6-7 10 5 2 10 2 15 0-2-4-4-8-8-10z" fill="#A576E0"/>
+    <rect x="198" y="86" width="32" height="4" fill="url(#crown)" opacity=".9"/>
+    <!-- codex -->
+    <g transform="rotate(-6 214 86)">
+      <rect x="196" y="78" width="36" height="16" rx="2" fill="url(#codex)"/>
+      <path d="M214 78v16" stroke="#C9AE84" stroke-width="1.6"/>
+      <path d="M201 83h9M201 88h9M218 83h9M218 88h9" stroke="#BFA478" stroke-width="1.2"/>
+      <path d="M232 78v16" stroke="#B03249" stroke-width="1.6"/>
+    </g>
+    <path d="M198 80c-4 2-6 5-6 9" stroke="#EFC49A" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M230 80c4 2 6 5 6 9" stroke="#EFC49A" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- scribe -->
+  <g>
+    <path d="M340 104V84c0-6 5-10 12-10s12 4 12 10v20z" fill="#7E63A8"/>
+    <circle cx="352" cy="66" r="7" fill="#E3B183"/>
+    <path d="M345 66c1-6 13-6 14 0 2-6-1-10-7-10s-9 4-7 10z" fill="#3F3128"/>
+    <path d="M344 82c-5 3-7 7-8 11" stroke="#E3B183" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+    <rect x="330" y="92" width="44" height="12" rx="2" fill="#6B4A2E"/>
+    <rect x="330" y="90" width="44" height="3" fill="#8A6440"/>
+    <rect x="336" y="84" width="20" height="6" rx="2" fill="#FFF3DA"/>
+    <path d="M356 84l8-10" stroke="#F2B544" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- law books -->
+  <g>
+    <rect x="392" y="96" width="34" height="8" rx="2" fill="#8C4A5E"/>
+    <rect x="396" y="89" width="28" height="7" rx="2" fill="#A85B70"/>
+    <rect x="400" y="82" width="22" height="7" rx="2" fill="#8C4A5E"/>
+    <path d="M406 85h10" stroke="#F2C24E" stroke-width="1.4"/>
+    <path d="M402 92h12" stroke="#F2C24E" stroke-width="1.4"/>
+  </g>
+
+  <rect y="104" width="480" height="28" fill="url(#floor)"/>
+  <rect y="104" width="480" height="3" fill="#F2E2C9"/>
+  <path d="M0 122c60-6 120-6 180 0s120 6 180 0 90-4 120 0v10H0z" fill="#8A6A4A" opacity=".35"/>
+  <ellipse cx="214" cy="106" rx="30" ry="4" fill="#3A2A20" opacity=".3"/>
+  <ellipse cx="352" cy="106" rx="20" ry="3" fill="#3A2A20" opacity=".28"/>
+  <rect width="480" height="132" fill="url(#shade)"/>
+  <path d="M170 0h140l-70 132h-64z" fill="#FFEDB4" opacity=".16"/>
+  <g fill="#FFE9A8" opacity=".1">
+    <circle cx="24" cy="18" r="1"/><circle cx="72" cy="46" r="1"/><circle cx="120" cy="22" r="1"/>
+    <circle cx="168" cy="58" r="1"/><circle cx="216" cy="30" r="1"/><circle cx="264" cy="66" r="1"/>
+    <circle cx="312" cy="26" r="1"/><circle cx="360" cy="52" r="1"/><circle cx="408" cy="20" r="1"/>
+    <circle cx="456" cy="48" r="1"/><circle cx="48" cy="90" r="1"/><circle cx="144" cy="104" r="1"/>
+    <circle cx="240" cy="88" r="1"/><circle cx="336" cy="100" r="1"/><circle cx="432" cy="86" r="1"/>
+  </g>
+  <rect width="480" height="132" fill="url(#vig)"/>
+</svg>
