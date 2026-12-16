@@ -1,5 +1,5 @@
 const basePanel7=lessonPanel;
-const art7={14:'images/01.png',15:'images/ch15.webp',16:'images/ch16.webp'};
+const art7={1:'images/art-ch1.webp',2:'images/art-ch2.webp',13:'images/art-ch13.webp',14:'images/art-ch14.webp',15:'images/art-ch15.webp',16:'images/art-ch16.webp'};
 const sound7={1:'audio/02.mp3',2:'audio/03.mp3',13:'audio/04.mp3',14:'audio/01.mp3',15:'audio/ch15.mp3',16:'audio/ch16.mp3'};
 function pic7(src,label){return `<figure class="visual7"><button onclick="zoomNew('${src}')" aria-label="Μεγέθυνση εικόνας"><img src="${src}" alt="${esc(label)}" loading="lazy"></button><figcaption>${esc(label)} · Πάτησε για μεγέθυνση</figcaption></figure>`}
 function speed7(b){b.closest('.listen7').querySelector('audio').playbackRate=Number(b.value)}
