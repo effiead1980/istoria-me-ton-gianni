@@ -484,7 +484,7 @@ footer{padding:26px;color:#A08C7A;text-align:center;font-size:13px}
 .prompt7,.oralhelp{
   background:var(--teal-soft);border:2px solid #B7E3D9;padding:16px;border-radius:var(--r-md);margin:16px 0
 }
-.prompt7 b{font-family:var(--head)}
+.prompt7{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;gap:8px 12px;padding:16px}.prompt7::before{position:static;grid-column:1;grid-row:1;width:44px;height:44px}.prompt7 b{font-family:var(--head);grid-column:2;grid-row:1;min-width:0;overflow-wrap:anywhere}.prompt7 p{grid-column:1/-1;margin:4px 0 0}.library-group{margin:24px 0}.library-row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:10px 0}.library-row b{flex:1 1 250px;overflow-wrap:anywhere}.library-row button{flex:0 0 auto;max-width:100%}
 .oralhelp{background:var(--sun-soft);border-color:#F3CE93}
 .choices7,.oralgrid7{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
 .choices7 button{
