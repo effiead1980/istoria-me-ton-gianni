@@ -310,3 +310,33 @@ function studyMap(d){return '<figure class="visual7"><a href="'+d.map+'" target=
 const previousStudyRender=render;
 render=function(){if('speechSynthesis' in window)speechSynthesis.cancel();previousStudyRender()};
 render();
+
+/* NotebookLM media supplied by the parent. */
+const notebookMedia={
+  "17": {
+    "audio": "https://media.base44.com/files/public/6b2278d3040b37d6c7bf95c9/52a07dda6f4f67cdc1fd875dc38ce971_ch17-notebook.mp3",
+    "duration": "1:57",
+    "video": "https://media.base44.com/videos/public/6b2278d3040b37d6c7bf95c9/e6eb3c7d468cee47d912b3c4710f2664_ch17-notebook.mp4",
+    "videoDuration": "1:14",
+    "image": "https://media.base44.com/images/public/6b2278d3040b37d6c7bf95c9/f029ef7e4c81a6903a28f659f8e36f0f_ch17-infographic.webp"
+  },
+  "18": {
+    "audio": "https://media.base44.com/files/public/6b2278d3040b37d6c7bf95c9/5739448962973eea7440ef645d777e5e_ch18-notebook.mp3",
+    "duration": "1:50",
+    "image": "https://media.base44.com/images/public/6b2278d3040b37d6c7bf95c9/a7b02ae97f70314e9847516ce5c9e765_ch18-infographic.webp"
+  }
+};
+const lessonBeforeNotebook=lessonPanel;
+function notebookInfographic(n){
+ const m=notebookMedia[n];if(!m?.image)return '';
+ return '<section class="card"><h2>Εικονογραφημένο σχεδιάγραμμα</h2><figure class="visual7" style="margin:0"><a href="'+m.image+'" target="_blank" rel="noopener"><img src="'+m.image+'" alt="Εικονογραφημένο σχεδιάγραμμα κεφαλαίου '+n+'" style="width:100%;height:auto" loading="lazy"></a><figcaption>Πάτησε την εικόνα για μεγέθυνση ή εκτύπωση.</figcaption></figure><p class="muted">Εικονογράφηση NotebookLM, όχι ιστορική πηγή. Στην εικόνα της Κωνσταντινούπολης εμφανίζονται αναχρονιστικοί μιναρέδες. Η Αγία Σοφία της βυζαντινής εποχής δεν είχε μιναρέδες.'+(n===17?' Η προστασία της πρωτεύουσας δεν σήμαινε ότι όλα τα σύνορα παρέμειναν αμετάβλητα.':'')+'</p></section>';
+}
+lessonPanel=function(c){
+ const n=Number(c.number),m=notebookMedia[n]; if(!m)return lessonBeforeNotebook(c);
+ if(currentTab==='audio')return '<section class="listen7"><h2>Ακούω σε μικρά βήματα</h2><div class="prompt7"><b>Πριν ακούσεις</b><p>'+esc(c.inquiry)+'</p></div><div class="card"><h3>Άκου τη σύντομη αφήγηση</h3><audio controls preload="metadata" style="width:100%" src="'+m.audio+'"></audio><p class="muted">Διάρκεια '+m.duration+' · Ηχητικό NotebookLM</p><a href="'+m.audio+'" target="_blank" rel="noopener">Άνοιξε το ηχητικό σε νέα καρτέλα</a></div><div class="prompt7"><b>Αφού ακούσεις</b><p>Πες με δικά σου λόγια ποιο ήταν το πρόβλημα, τι αποφασίστηκε και ποιο ήταν το αποτέλεσμα.</p></div><details><summary>Δες το κείμενο μελέτης</summary><p>'+esc(c.transcript||c.content)+'</p><p class="muted">Συμπληρωματική αφήγηση, όχι απομαγνητοφώνηση του ηχητικού.</p></details></section>';
+ if(currentTab==='video'&&m.video)return '<section class="card"><h2>Βλέπω και ανακαλύπτω</h2><video controls preload="metadata" playsinline style="width:100%;height:auto;border-radius:12px" src="'+m.video+'"></video><p class="muted">Διάρκεια '+m.videoDuration+' · Βίντεο NotebookLM</p><a href="'+m.video+'" target="_blank" rel="noopener">Άνοιξε το βίντεο σε νέα καρτέλα</a></section><div class="prompt7"><b>Μετά το βίντεο</b><p>Ποιο πρόβλημα προσπάθησαν να λύσουν οι Βυζαντινοί; Ποιες επιλογές είχαν;</p></div>';
+ if(currentTab==='map')return lessonBeforeNotebook(c)+notebookInfographic(n);
+ return lessonBeforeNotebook(c);
+};
+render();
+
